@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Vibe Test</title>
+</head>
+<body>
+<h1>Hello Vibe Coding!</h1>
+<button id="show-message">顯示訊息</button>
+<p id="message" hidden>Hello Vibe!</p>
+
+<script>
+  const button = document.getElementById("show-message");
+  const message = document.getElementById("message");
+
+  button.addEventListener("click", () => {
+    message.hidden = false;
+  });
+</script>
+</body>
+</html>
